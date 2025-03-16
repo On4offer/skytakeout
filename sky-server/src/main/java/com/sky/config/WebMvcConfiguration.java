@@ -85,6 +85,5 @@ public class WebMvcConfiguration extends WebMvcConfigurationSupport {
         // 将自己的消息转换器对象追加到mvc框架的转换器集合（容器）中
         converters.add(0,converter);
 
-        //001001
     }
 }
