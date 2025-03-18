@@ -85,12 +85,12 @@ public class EmployeeServiceImpl implements EmployeeService {
         // 设置密码，默认密码为123456，需要进行md5加密处理
         employee.setPassword(DigestUtils.md5DigestAsHex(PasswordConstant.DEFAULT_PASSWORD.getBytes()));
 
-        // 设置创建时间、更新时间、创建人、修改人
-        employee.setCreateTime(LocalDateTime.now());
-        employee.setUpdateTime(LocalDateTime.now());
-        // TODO已完成 获取当前登录用户的id
-        employee.setCreateUser(BaseContext.getCurrentId());
-        employee.setUpdateUser(BaseContext.getCurrentId());
+//        // 设置创建时间、更新时间、创建人、修改人
+//        employee.setCreateTime(LocalDateTime.now());
+//        employee.setUpdateTime(LocalDateTime.now());
+//        // TODO已完成 获取当前登录用户的id
+//        employee.setCreateUser(BaseContext.getCurrentId());
+//        employee.setUpdateUser(BaseContext.getCurrentId());
 
         employeeMapper.insert(employee);
 
@@ -154,10 +154,10 @@ public class EmployeeServiceImpl implements EmployeeService {
         Employee employee = new Employee();
         BeanUtils.copyProperties(employeeDTO, employee);
 
-        // 设置更新时间、修改人
-        employee.setUpdateTime(LocalDateTime.now());
-        // TODO已完成 获取当前登录用户的id
-        employee.setUpdateUser(BaseContext.getCurrentId());
+//        // 设置更新时间、修改人
+//        employee.setUpdateTime(LocalDateTime.now());
+//        // TODO已完成 获取当前登录用户的id
+//        employee.setUpdateUser(BaseContext.getCurrentId());
 
         employeeMapper.update(employee);
     }
